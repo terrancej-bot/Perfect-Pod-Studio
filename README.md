@@ -1,3 +1,5 @@
+This app is now Baravii: https://github.com/terrancej-bot/Baravii
+
 # Perfect Pod Studio
 
 Podcast editing studio by FITMEN Media Group LLC.
